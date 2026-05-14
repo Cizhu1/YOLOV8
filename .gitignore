@@ -1,0 +1,48 @@
+# Local environment
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime logs and databases
+*.log
+backend/instance/
+backend/tmp/
+tmp/
+*.sqlite3
+*.sqlite3-*
+
+# Uploaded/generated detection artifacts
+backend/app/static/uploads/
+backend/app/static/results/
+backend/app/static/admin/datasets/
+backend/app/static/admin/models/
+
+# Local tool state
+backend/.yolo-config/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
